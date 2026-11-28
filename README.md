@@ -7,3 +7,6 @@ kubectl apply -f app.yml
 ## Verify
 kubectl get pods
 kubectl get svc
+
+## Author
+Name: asimaA272

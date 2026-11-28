@@ -1,0 +1,1 @@
+# No Python dependencies - Kubernetes manifests only
